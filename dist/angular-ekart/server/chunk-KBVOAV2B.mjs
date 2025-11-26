@@ -1,0 +1,2 @@
+import './polyfills.server.mjs';
+import{A as C,a as p,b as i,c as r,d as n,e as m,f as a,g as f,l as s,o as c,q as l,r as d,u}from"./chunk-RDJD36W4.mjs";var t=class e{title="Ekart";static \u0275fac=function(o){return new(o||e)};static \u0275cmp=p({type:e,selectors:[["app-root"]],standalone:!0,features:[f],decls:2,vars:1,template:function(o,R){o&1&&(r(0,"h2"),m(1),n()),o&2&&(i(),a(" welcome to ",R.title," "))}})};var g=[];var v={providers:[s({eventCoalescing:!0}),C(g),d()]};var b={providers:[u()]},A=c(v,b);var y=()=>l(t,A),B=y;export{B as a};
